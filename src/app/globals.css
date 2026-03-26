@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #ed8f07;
+  --color-primary-hover: #ff6b00;
+  --color-dark: #222222;
+  --color-light: #666666;
+  --color-graybg: #F6F6F6;
+  --color-darkbg: #17141A;
+  
+  --font-urbanist: var(--font-urbanist);
+
+  --animate-scroll: scroll 40s linear infinite;
+  --animate-float: float 8s ease-in-out infinite;
+
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  @keyframes float {
+    0%   { transform: translateY(-40%) translateX(0px)    rotate(10deg); }
+    20%  { transform: translateY(-47%) translateX(15px)   rotate(16deg); }
+    40%  { transform: translateY(-42%) translateX(8px)    rotate(8deg); }
+    60%  { transform: translateY(-37%) translateX(-15px)  rotate(4deg); }
+    80%  { transform: translateY(-43%) translateX(-8px)   rotate(12deg); }
+    100% { transform: translateY(-40%) translateX(0px)    rotate(10deg); }
+  }
+}
+
+body {
+  font-family: var(--font-urbanist), sans-serif;
+  background-color: var(--color-graybg);
+  color: var(--color-dark);
+  overflow-x: hidden;
+}
